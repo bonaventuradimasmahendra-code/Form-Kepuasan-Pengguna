@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Pengguna</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>📋 Data Rating Pengguna</h1>
+    <table>
+      <tr>
+        <th>ID</th>
+        <th>Nama</th>
+        <th>Rating</th>
+        <th>Kritik/Saran</th>
+      </tr>
+      {% for item in items %}
+      <tr>
+        <td>{{ item[0] }}</td>
+        <td>{{ item[1] }}</td>
+        <td>{{ item[2] }}</td>
+        <td>{{ item[3] }}</td>
+      </tr>
+      {% endfor %}
+    </table>
+
+    <div class="nav-links">
+      <a href="/">🏠Kembali</a>
+    </div>
+  </div>
+</body>
+</html>
